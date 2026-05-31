@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mini Cup Soccer Support</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #07111f;
+      --panel: #0e1c2e;
+      --text: #f7fbff;
+      --muted: #b7c8d9;
+      --line: #29405e;
+      --accent: #ffd34f;
+      --link: #79c7ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.55;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 20% 0%, rgba(121, 199, 255, .2), transparent 32rem),
+        linear-gradient(145deg, #07111f 0%, #10263b 52%, #08121f 100%);
+    }
+    main {
+      width: min(920px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 56px 0 64px;
+    }
+    header {
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--line);
+    }
+    h1, h2 { line-height: 1.12; margin: 0; }
+    h1 {
+      font-size: clamp(2.25rem, 5vw, 4rem);
+      letter-spacing: 0;
+    }
+    h2 {
+      margin-top: 32px;
+      font-size: 1.3rem;
+      color: var(--accent);
+    }
+    p, li { color: var(--muted); }
+    a { color: var(--link); }
+    .tagline {
+      max-width: 720px;
+      margin: 14px 0 0;
+      font-size: 1.08rem;
+    }
+    .panel {
+      margin-top: 28px;
+      padding: 22px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: rgba(14, 28, 46, .78);
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 18px;
+    }
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0 16px;
+      border: 1px solid rgba(255, 211, 79, .6);
+      border-radius: 8px;
+      color: #07111f;
+      background: var(--accent);
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .button.secondary {
+      color: var(--text);
+      background: transparent;
+      border-color: var(--line);
+    }
+    footer {
+      margin-top: 44px;
+      padding-top: 22px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: .95rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Mini Cup Soccer Support</h1>
+      <p class="tagline">Help and support information for Mini Cup Soccer on iOS.</p>
+      <div class="actions">
+        <a class="button" href="https://github.com/agentsnakegame-creator/minicup-soccer-support/issues/new">Open a Support Request</a>
+        <a class="button secondary" href="./privacy/">Privacy Policy</a>
+      </div>
+    </header>
+
+    <section class="panel">
+      <h2>Purchases and Restores</h2>
+      <p>If a costume pack purchase does not appear in the game, open the Store screen and tap Restore Purchases. Make sure the device is signed into the same Apple ID used for the purchase.</p>
+    </section>
+
+    <section class="panel">
+      <h2>Game Center</h2>
+      <p>Leaderboard and ranked rating features use Apple Game Center. If Game Center is unavailable, check iOS Settings and make sure Game Center is enabled for the current Apple ID.</p>
+    </section>
+
+    <section class="panel">
+      <h2>Gameplay Help</h2>
+      <p>Mini Cup Soccer is designed for quick landscape matches. Use the in-game menu to return to team select, open the store, restore purchases, and manage available modes.</p>
+    </section>
+
+    <footer>
+      <p>Mini Cup Soccer is published by Larry Dominic. Last updated May 31, 2026.</p>
+    </footer>
+  </main>
+</body>
+</html>
